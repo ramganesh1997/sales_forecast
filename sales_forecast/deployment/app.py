@@ -52,7 +52,7 @@ if st.button("Predict Sales"):
     input_df['Store_Age'] = current_year - input_df['Store_Establishment_Year']
     input_df['Store_Type_Location'] = input_df['Store_Type'] + '_' + input_df['Store_Location_City_Type']
     input_df['Price_per_Unit_Weight'] = input_df['Product_MRP'] / input_df['Product_Weight']
-    
+
     # Ensure column order matches X_train if not already handled by the pipeline
     # This is crucial for consistency if the pipeline doesn't explicitly handle column order.
     # The ColumnTransformer 'passthrough' will pass through columns not specified.
